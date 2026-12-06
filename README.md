@@ -12,15 +12,26 @@
 
 ---
 
+### 👋 About Me
+
+I build **high-performance systems in pure Rust** and **cross-platform apps in Flutter** — from eBook and PDF engines to terminal utilities and Windows tooling. Most of my work is offline-first, lightweight, and written to run fast on modest hardware.
+
+- 🔭 Currently building **[ebook-rs](https://github.com/SV-stark/ebook-rs)** — a pure Rust multi-format eBook engine (EPUB2/3, MOBI, AZW3, KFX)
+- 🧰 Also maintaining **[PDFbull](https://github.com/SV-stark/PDFbull)**, **[rusdu](https://github.com/SV-stark/rusdu)** and **[AstroNaksh](https://github.com/SV-stark/AstroNaksh)**
+- 🌱 Exploring Tauri + React for native desktop UIs
+- 💬 Ask me about Rust performance work, parsing binary formats, or Flutter architecture
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=SV-stark&show_icons=true&theme=tokyonight&rank_icon=github&count_private=true&include_all_commits=true" height="192px" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SV-stark&layout=compact&theme=tokyonight&count_private=true" height="192px" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SV-stark&show_icons=true&theme=tokyonight&rank_icon=github&include_all_commits=true" height="192px" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SV-stark&layout=compact&theme=tokyonight" height="192px" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SV-stark&theme=tokyonight" alt="streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=SV-stark&theme=tokyonight" alt="streak stats" />
 </p>
 
 ---
@@ -45,13 +56,22 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/SV-stark/FileConverter-rs">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=SV-stark&repo=FileConverter-rs&theme=tokyonight" alt="FileConverter-rs" />
+  </a>
+  <a href="https://github.com/SV-stark/QuaRyst">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=SV-stark&repo=QuaRyst&theme=tokyonight" alt="QuaRyst" />
+  </a>
+</p>
+
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,c,java,dart,kotlin&theme=dark" alt="Languages" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=flutter,docker,git,github,vscode,idea,androidstudio&theme=dark" alt="Frameworks and Tools" />
+  <img src="https://skillicons.dev/icons?i=rust,python,c,dart,kotlin,typescript,javascript&theme=dark" alt="Languages" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,react,tauri,docker,linux,git,github,vscode,idea,androidstudio&theme=dark" alt="Frameworks and Tools" />
 </p>
 
 ---
